@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You 💖</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { 
+            margin:0; padding:0; 
+            display:flex; 
+            justify-content:center; 
+            align-items:center; 
+            height:100vh; 
+            background: linear-gradient(#ffb6c1, #ffe4e1); 
+            font-family: Arial, sans-serif; 
+            text-align:center;
+        }
+        button {
+            font-size: 30px;
+            padding: 20px 40px;
+            border:none;
+            border-radius:15px;
+            cursor:pointer;
+            background-color:#ff69b4;
+            color:white;
+        }
+        iframe { display:none; }
+    </style>
+</head>
+<body>
+    <button onclick="startValentine()">PLAY 💖</button>
+
+    <!-- Hidden YouTube Lyric Video -->
+    <iframe id="bgm" src="https://www.youtube.com/embed/UXbLxx3zRzE?enablejsapi=1" allow="autoplay"></iframe>
+
+    <script>
+        function startValentine() {
+            // Start music
+            const iframe = document.getElementById('bgm');
+            if (!iframe.src.includes('autoplay')) iframe.src += '&autoplay=1';
+
+            // Go to gifts page
+            window.location.href = "gifts.html"; // We’ll make this next
+        }
+    </script>
+</body>
+</html>
